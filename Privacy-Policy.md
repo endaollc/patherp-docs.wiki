@@ -1,14 +1,5 @@
-**PRIVACY POLICY**
-
-  
 
 **Last updated January 01, 2023**
-
-  
-
-  
-
-  
 
 This privacy notice for Endao, LLC ("**Company**," "**we**," "**us**," or "**our**"), describes how and why we might collect, store, use, and/or share ("**process**") your information when you use our services ("**Services**"), such as when you:
 
