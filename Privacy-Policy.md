@@ -384,10 +384,14 @@ We may update this privacy notice from time to time. The updated version will be
 If you have questions or comments about this notice, you may email us at info@endao.com or contact us by post at:
 
 Endao, LLC
+
 3616 Far West Blvd
+
 Suite 117-435
+
 Austin, TX 78731
-United Statesw
+
+United States
   
 **14\. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?**
 
