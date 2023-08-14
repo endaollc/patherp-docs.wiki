@@ -381,28 +381,14 @@ We may update this privacy notice from time to time. The updated version will be
 
 **13\. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?**
 
-  
-
 If you have questions or comments about this notice, you may email us at info@endao.com or contact us by post at:
 
-  
-
 Endao, LLC
-
 3616 Far West Blvd
-
 Suite 117-435
-
 Austin, TX 78731
-
-United States
-
+United Statesw
   
-
 **14\. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?**
 
-  
-
 Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it. To request to review, update, or delete your personal information, please visit: app-path.com.
-
-This privacy policy was created using Termly's [Privacy Policy Generator](https://termly.io/products/privacy-policy-generator/).
