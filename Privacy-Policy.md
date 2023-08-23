@@ -7,7 +7,7 @@ This privacy notice for Endao, LLC ("**Company**," "**we**," "**us**," or "**our
 
 *   Engage with us in other related ways, including any sales, marketing, or events
 
-**Questions or concerns?** Reading this privacy notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at \_\_\_\_\_\_\_\_\_\_.
+**Questions or concerns?** Reading this privacy notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at info@endao.com.
 
   
 
