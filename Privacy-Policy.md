@@ -119,6 +119,8 @@ We collect personal information that you voluntarily provide to us when you regi
 
 *   email addresses
 
+*   physical addresses
+
 **Sensitive Information.** We do not process sensitive information.
 
   
@@ -241,7 +243,7 @@ We may need to share your personal information in the following situations:
 
 *   **Business Transfers.** We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
 
-*   **Other Users.** When you share personal information (for example, by posting comments, contributions, or other content to the Services) or otherwise interact with public areas of the Services, such personal information may be viewed by all users and may be publicly made available outside the Services in perpetuity. Similarly, other users will be able to view descriptions of your activity, communicate with you within our Services, and view your profile.
+*   **Other Users.** When you share personal information (for example, by posting comments, contributions, or other content to the Services) such personal information may be viewed by all users in perpetuity. Similarly, other users will be able to view descriptions of your activity, communicate with you within our Services, and view your profile.
 
   
 
@@ -253,8 +255,7 @@ We may need to share your personal information in the following situations:
 
   
 
-We may use cookies and similar tracking technologies (like web beacons and pixels) to access or store information. Specific information about how we use such technologies and how you can refuse certain cookies is set out in our Cookie Notice.
-
+We may use cookies and similar tracking technologies (like web beacons and pixels) to access or store information. 
   
 
 **6\. HOW LONG DO WE KEEP YOUR INFORMATION?**
