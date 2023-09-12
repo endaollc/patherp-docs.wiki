@@ -111,7 +111,7 @@ We collect personal information that you voluntarily provide to us when you regi
 
   
 
-**Personal Information Provided by You.** The personal information that we collect depends on the context of your interactions with us and the Services, the choices you make, and the products and features you use. The personal information we collect may include the following:
+**Personal Information Provided by You.** The personal information that we collect depends on the context of your interactions with us and the Services, the choices you make, and the products and features you use. Personal Information shall include the personal information of others that You provide to us. The personal information we collect may include the following:
 
 *   names
 
