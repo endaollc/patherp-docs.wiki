@@ -49,7 +49,7 @@ This privacy notice for Endao, LLC ("**Company**," "**we**," "**us**," or "**our
 
   
 
-**How do you exercise your rights?** The easiest way to exercise your rights is by visiting .app-path.com, or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.
+**How do you exercise your rights?** The easiest way to exercise your rights is by using the contact form at https://pathwd.com. We will consider and act upon any request in accordance with applicable data protection laws.
 
   
 
